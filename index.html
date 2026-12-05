@@ -77,10 +77,15 @@ summary:after{content:"+";color:var(--g);font-weight:900;font-size:19px}
 details[open] summary:after{content:"−"}
 details p{color:var(--d);font-size:14.5px;margin-top:8px}
 .devcard{display:flex;align-items:center;gap:16px;flex-wrap:wrap;background:var(--c);border:1px solid var(--line);border-radius:18px;padding:20px 22px}
-.devcard img{width:56px;height:56px;border-radius:15px}
+.ava{flex:0 0 auto;width:64px;height:64px;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 50% 26%,#2c1b5e,#140c28 74%);box-shadow:0 0 0 1px #e2b86559,inset 0 1px 0 #ffffff1a}
+.ava span{font-weight:900;font-size:22px;line-height:1;letter-spacing:.5px;direction:ltr;background:linear-gradient(120deg,var(--g2),var(--g) 62%,var(--g3));-webkit-background-clip:text;background-clip:text;color:transparent}
+.dmail{display:inline-flex;align-items:center;gap:7px;margin-top:6px;color:var(--d);text-decoration:none;font-size:14px;direction:ltr;transition:color .2s}
+.dmail svg{width:15px;height:15px;flex:0 0 auto;opacity:.75;transition:opacity .2s}
+.dmail:hover{color:var(--g)}
+.dmail:hover svg{opacity:1}
 .dinfo{flex:1;min-width:180px}
 .dinfo b{display:block;font-size:18px;font-weight:900}
-.dinfo span{color:var(--d);font-size:14px}
+.dinfo span{display:block;color:var(--d);font-size:14px}
 footer{border-top:1px solid var(--line);padding:32px 0 40px;color:var(--d);font-size:13.5px}
 footer .w{text-align:center}
 .rv{opacity:0;transform:translateY(12px);transition:opacity .6s ease,transform .6s ease}
@@ -175,16 +180,16 @@ footer .w{text-align:center}
  <details class="rv"><summary>هل التطبيق محتاج إنترنت؟</summary><p>لا. المحتوى كله جوه التطبيق، وتقدر تذاكر وتعمل اختبار في أي وقت.</p></details>
  <details class="rv"><summary>بياخد بياناتي؟</summary><p>لا. مفيش حساب ولا تسجيل ولا تحليلات، وكل حاجة محفوظة على جهازك.</p></details>
  <details class="rv"><summary>الأندرويد رفض التثبيت</summary><p>اسمح «بتثبيت التطبيقات غير المعروفة» للمتصفح أو مدير الملفات اللي بتفتح بيه الملف، وبعد التثبيت تقدر تقفل الصلاحية.</p></details>
- <details class="rv"><summary>هل الأسئلة رسمية؟</summary><p>الأسئلة مادة تدريبية للمراجعة، مش مادة رسمية من المجلس الصحي المصري.</p></details>
- <details class="rv"><summary>بيشتغل على أي أندرويد؟</summary><p>أندرويد 6.0 أو أحدث، والتطبيق خفيف ومش محتاج مساحة كبيرة.</p></details>
+  <details class="rv"><summary>بيشتغل على أي أندرويد؟</summary><p>أندرويد 6.0 أو أحدث، والتطبيق خفيف ومش محتاج مساحة كبيرة.</p></details>
 </div></section>
 
 <section class="sec" id="dev"><div class="w">
  <h2 class="rv">المطور</h2>
  <div class="devcard rv">
-  <img src="data:image/webp;base64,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" alt="">
-  <div class="dinfo"><b>يوسف عبد الحميد</b><span>مطوّر التطبيق</span></div>
-  <a class="btn sm" href="mailto:yusufabdelhamid489@gmail.com">yusufabdelhamid489@gmail.com</a>
+  <div class="ava" aria-hidden="true"><span>YA</span></div>
+  <div class="dinfo"><b>Yusuf Abd El-hamid</b><span>مطوّر التطبيق</span>
+   <a class="dmail" href="mailto:yusufabdelhamid489@gmail.com"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.6 7.2 12 13l8.4-5.8"/></svg>yusufabdelhamid489@gmail.com</a>
+  </div>
  </div>
 </div></section>
 
