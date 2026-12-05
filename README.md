@@ -1,56 +1,61 @@
 # Licentia
 
-تطبيق أندرويد لمذاكرة أسئلة التمريض لامتحان الترخيص. عربي وإنجليزي، وكل حاجة فيه شغّالة من غير إنترنت ومن غير حساب.
+Licentia is an Android app for preparing the Egyptian nursing licensure exam. It works fully offline and needs no account.
 
-## المحتوى
+## What it is
 
-- 765 سؤال تدريبي على 9 أقسام: صحة البالغين، صحة الأم والنساء، تمريض الأطفال، الأساسيات، الإدارة والقيادة، الرعاية الحرجة، الأدوية، الصحة النفسية، صحة المجتمع.
-- وضع مذاكرة: الإجابة الصح معلّمة، وتحت كل سؤال شرح مصري بسيط يفهّم الفكرة.
-- وضع اختبار: الإجابات مخفية، بمؤقت، والنتيجة تظهر في الآخر مع مراجعة سؤال بسؤال.
-- بنك أسئلة ونسبة إنجاز لكل قسم.
-- مسرد فيه 71 مصطلح.
-- تقدم ومستويات وستريك محفوظين على الجهاز، وقايمة بالأخطاء للمراجعة.
-- 7 ثيمات، وواجهة عربي أو إنجليزي، وحجم خط وتباعد أسطر ووضع قراءة ليلي.
-- الهدف اليومي وثواني السؤال الموقوت من الإعدادات.
+- 765 practice questions across 9 categories: adult health, maternal and women's health, pediatric nursing, fundamentals, management and leadership, critical care, pharmacology, mental health, community health.
+- Study mode: the correct answer is marked and an explanation sits under every question.
+- Exam mode: answers are hidden, a timer runs, and the score and a question-by-question review come at the end.
+- A 71-term glossary.
+- 7 themes, Arabic or English interface, adjustable text size and line spacing, and a night reading mode.
+- Progress, levels and a streak are stored on the device. No account, no tracking, no network permission.
+- Explanations are written in plain Egyptian Arabic.
 
-## الإصدار
+## Requirements
 
-1.0.2 — `com.licentia.app` — ملف APK للتثبيت المباشر على أندرويد.
+- An Android phone, 6.0 or newer.
+- A small amount of free storage.
+- No internet connection and no account after installing.
 
-## المتطلبات
+## Install
 
-- موبايل أندرويد 6.0 أو أحدث.
-- مساحة صغيرة على الجهاز.
-- بعد التثبيت مش محتاج نت ولا حساب.
+1. Download `Licentia.apk` from the latest release.
+2. If Android warns about installing from an unknown source, allow your browser or file manager to install apps in the device settings.
+3. Open the file and tap Install.
 
-## التثبيت
+## Download
 
-1. نزّل `Licentia.apk` من صفحة التحميل.
-2. لو ظهر تحذير إن التثبيت من مصدر غير معروف، اسمح للمتصفح أو مدير الملفات بتثبيت التطبيقات من إعدادات الجهاز.
-3. افتح الملف واضغط تثبيت.
-
-## الصفحة
-
-`index.html` صفحة تحميل واحدة مستقلة. الخط (Cairo) والأيقونة ولقطات الشاشة كلها جواها، فمفيش أي طلب لملف من برّه ومفيش خطوط ولا سكربتات من النت.
-
-زر التحميل بيوصل لأحدث نسخة على GitHub Releases:
+The latest APK is always at:
 
 ```
 https://github.com/Yu2rag/licentia/releases/latest/download/Licentia.apk
 ```
 
-عشان تنشر نسخة جديدة: ارفع الـAPK في Release جديد باسم `Licentia.apk`، واللينك هيفضل شغال لأنه بيشاور على `latest`. لو غيّرت رقم الإصدار، غيّره في العنوان وفي سطر الميتا جوه `index.html`.
+Every version is listed on the [releases page](https://github.com/Yu2rag/licentia/releases). The download button on the landing page points at the `latest` link, so a new release named `Licentia.apk` takes over without touching the page.
 
-## محتويات الفولدر
+## What is in this repo
 
-| الملف | إيه هو |
+| File | What it is |
 | --- | --- |
-| `index.html` | صفحة التحميل. ملف واحد مستقل، الخط والصور جواه. |
-| `README.md` | الملف ده. |
-| `COPYRIGHT.txt` | إشعار حقوق النشر والملكية. |
-| `icon.png` | أيقونة التطبيق 512×512، مستخدمة كـfavicon للصفحة. |
+| `index.html` | The landing page. One self-contained file: the font, the icon and the screenshots are embedded, so it makes no external requests. |
+| `README.md` | This file. |
+| `COPYRIGHT.txt` | The copyright and ownership notice. |
+| `icon.png` | The app icon, 512x512, also used as the page favicon. |
 
-## المطوّر
+## How the page is published
 
-يوسف عبد الحميد — القاهرة، مصر
+GitHub Pages serves `index.html` from the `main` branch at the repository root, so the page lives at https://yu2rag.github.io/licentia/. Pushing to `main` republishes it.
+
+## Note on the app build
+
+The Android app is built separately. This repository hosts the landing page and the release asset, not the app source code.
+
+## Licence
+
+All rights reserved. See [COPYRIGHT.txt](COPYRIGHT.txt) for the terms.
+
+## Developer
+
+Yusuf Abd El-hamid, Cairo, Egypt
 yusufabdelhamid489@gmail.com
