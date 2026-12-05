@@ -1,0 +1,42 @@
+COPYRIGHT NOTICE
+
+Licentia — Nursing Licensure Exam Prep
+Version 1.0.0
+
+Copyright (c) 2026 Yusuf Abd El-hamid. All rights reserved.
+
+Licentia, including its name, icon, design, user interface, source code,
+question bank, explanations, glossary and all other content, is the work
+and property of Yusuf Abd El-hamid, who holds the copyright in it.
+
+No part of this app or its content may be copied, reproduced, modified,
+distributed, redistributed, resold, republished, sublicensed or made
+available to others, in whole or in part, in any form or by any means,
+without the prior written permission of the copyright holder.
+
+Developer and copyright holder
+Yusuf Abd El-hamid
+Cairo, Egypt
+
+
+----------------------------------------------------------------------
+
+إشعار حقوق النشر
+
+تطبيق Licentia — تحضير امتحان ترخيص التمريض
+الإصدار 1.0.0
+
+حقوق النشر © 2026 يوسف عبد الحميد. جميع الحقوق محفوظة.
+
+تطبيق Licentia، بما فيه الاسم والأيقونة والتصميم وواجهة الاستخدام والكود
+وبنك الأسئلة والشروح والمسرد وكل محتواه، هو عمل وملك يوسف عبد الحميد،
+وهو صاحب حقوق النشر عليه.
+
+لا يجوز نسخ أي جزء من التطبيق أو محتواه أو إعادة إنتاجه أو تعديله أو
+توزيعه أو إعادة توزيعه أو بيعه أو إعادة نشره أو الترخيص من الباطن أو
+إتاحته للغير، كليًا أو جزئيًا، بأي شكل أو وسيلة، من غير إذن كتابي مسبق
+من صاحب حقوق النشر.
+
+المطوّر وصاحب حقوق النشر
+يوسف عبد الحميد
+القاهرة، مصر

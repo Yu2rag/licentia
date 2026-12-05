@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Licentia — تحضير امتحان ترخيص التمريض</title>
+<meta name="description" content="Licentia: تطبيق أندرويد لتحضير امتحان ترخيص التمريض، بشرح مصري بسيط تحت كل إجابة، ويعمل من غير إنترنت.">
+<meta name="theme-color" content="#140b26">
+<link rel="icon" type="image/png" href="icon.png">
+<style>
+  :root{
+    --bg-deep:#0d0718;
+    --bg-mid:#100820;
+    --bg-top:#160c29;
+    --gold:#e8cd85;
+    --gold-strong:#d9b25c;
+    --gold-deep:#c9a227;
+    --lilac:#cbb8ff;
+    --ink:#f7f2fb;
+    --muted:#b4a9c8;
+    --hairline:rgba(232,205,133,.18);
+    --card:rgba(255,255,255,.045);
+    --card-line:rgba(255,255,255,.08);
+    --heading:"Noto Kufi Arabic","Segoe UI",Tahoma,Arial,sans-serif;
+    --body:"Noto Sans Arabic","Segoe UI",Tahoma,Arial,sans-serif;
+    --latin:"Segoe UI","Helvetica Neue",Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;
+    min-height:100vh;
+    color:var(--ink);
+    font-family:var(--body);
+    font-size:16px;
+    line-height:1.8;
+    background:
+      radial-gradient(880px 520px at 80% -10%, rgba(124,79,214,.32), transparent 62%),
+      radial-gradient(720px 460px at 4% 8%, rgba(201,162,39,.13), transparent 60%),
+      linear-gradient(180deg, var(--bg-top) 0%, var(--bg-mid) 42%, var(--bg-deep) 100%);
+    background-attachment:fixed;
+  }
+  .wrap{max-width:620px;margin:0 auto;padding:76px 22px 48px}
+
+  /* ---------- hero ---------- */
+  .hero{text-align:center}
+  .tile{
+    width:104px;height:104px;margin:0 auto;
+    border-radius:26px;
+    background:linear-gradient(160deg,#241341 0%,#180d2e 60%,#120a22 100%);
+    border:1px solid rgba(232,205,133,.42);
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 20px 48px rgba(0,0,0,.55), 0 0 60px rgba(201,162,39,.16), inset 0 1px 0 rgba(255,255,255,.10);
+  }
+  .tile svg{width:56px;height:56px;display:block}
+  h1{
+    margin:30px 0 0;
+    font-family:var(--latin);
+    font-size:clamp(46px,13vw,72px);
+    font-weight:600;
+    line-height:1.1;
+    letter-spacing:-.02em;
+    color:var(--gold);
+  }
+  @supports (-webkit-background-clip:text){
+    h1{
+      background:linear-gradient(180deg,#fdf4da 0%,#ecd49b 46%,var(--gold-deep) 100%);
+      -webkit-background-clip:text;
+      background-clip:text;
+      color:transparent;
+    }
+  }
+  .tagline{
+    margin:14px 0 0;
+    font-size:clamp(16px,4.6vw,19px);
+    font-weight:600;
+    color:var(--lilac);
+  }
+
+  /* ---------- download ---------- */
+  .dl{
+    display:flex;align-items:center;justify-content:center;gap:12px;
+    width:100%;max-width:400px;
+    margin:40px auto 0;
+    padding:19px 24px;
+    border-radius:18px;
+    background:linear-gradient(180deg,#f4e0a6 0%,var(--gold-strong) 52%,var(--gold-deep) 100%);
+    color:#241500;
+    font-family:var(--heading);
+    font-size:19px;font-weight:700;
+    text-decoration:none;
+    border:1px solid rgba(255,255,255,.30);
+    box-shadow:0 16px 36px rgba(201,162,39,.26), inset 0 1px 0 rgba(255,255,255,.62);
+    transition:transform .15s ease, box-shadow .15s ease;
+  }
+  .dl:hover,.dl:focus-visible{transform:translateY(-1px);box-shadow:0 20px 44px rgba(201,162,39,.34), inset 0 1px 0 rgba(255,255,255,.62)}
+  .dl:active{transform:translateY(0)}
+  .dl svg{width:22px;height:22px;flex:none}
+  .meta{
+    margin:14px 0 0;
+    font-size:13px;
+    color:var(--muted);
+  }
+  .meta bdi{color:#ded4f0}
+
+  /* ---------- steps ---------- */
+  section{margin-top:60px}
+  .label{
+    display:flex;align-items:center;gap:12px;
+    margin:0 0 18px;
+    font-family:var(--heading);
+    font-size:13px;font-weight:600;
+    letter-spacing:.08em;
+    color:var(--gold);
+  }
+  .label::after{content:"";flex:1;height:1px;background:var(--hairline)}
+  .steps{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+  .steps li{
+    display:flex;gap:14px;align-items:flex-start;
+    padding:16px 17px;
+    background:var(--card);
+    border:1px solid var(--card-line);
+    border-radius:16px;
+  }
+  .steps .num{
+    flex:none;width:28px;height:28px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;
+    font-family:var(--latin);
+    font-size:13px;font-weight:700;
+    color:#241500;
+    background:linear-gradient(180deg,#f0d99a,var(--gold-deep));
+    margin-top:2px;
+  }
+  .steps p{margin:0;font-size:14.5px;color:#e3daef;line-height:1.75}
+  .steps strong{color:#fff;font-weight:600}
+
+  /* ---------- footer ---------- */
+  footer{
+    margin-top:64px;
+    padding-top:26px;
+    border-top:1px solid var(--hairline);
+    text-align:center;
+  }
+  .dev{font-family:var(--heading);font-size:15px;font-weight:600;color:#fff;margin:0}
+  .role{font-size:12.5px;color:var(--muted);margin:2px 0 0}
+  .mail{
+    display:inline-block;
+    margin-top:12px;
+    color:var(--lilac);
+    text-decoration:none;
+    font-size:13.5px;
+    direction:ltr;
+    border-bottom:1px solid rgba(203,184,255,.35);
+    padding-bottom:1px;
+  }
+  .mail:hover,.mail:focus-visible{color:#fff;border-bottom-color:#fff}
+  .copy{margin:18px 0 0;font-size:12px;color:#8d84a3}
+
+  @media (max-width:520px){
+    .wrap{padding:56px 18px 40px}
+    .tile{width:92px;height:92px;border-radius:23px}
+    .tile svg{width:50px;height:50px}
+    section{margin-top:48px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="tile" aria-hidden="true">
+      <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+          <linearGradient id="g" x1="14" y1="6" x2="50" y2="58" gradientUnits="userSpaceOnUse">
+            <stop offset="0" stop-color="#f7e6b4"/>
+            <stop offset=".55" stop-color="#d9b25c"/>
+            <stop offset="1" stop-color="#b98f1f"/>
+          </linearGradient>
+        </defs>
+        <path d="M32 4.5 53 12v18.5c0 12.4-8.6 23.2-21 28.9-12.4-5.7-21-16.5-21-28.9V12L32 4.5Z"
+              fill="url(#g)" stroke="#f3dda4" stroke-width="1.4" stroke-linejoin="round"/>
+        <path d="M22.5 32.2 29 38.7l13-14"
+              stroke="#1b1030" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      </svg>
+    </div>
+
+    <h1 dir="ltr">Licentia</h1>
+    <p class="tagline">تحضير امتحان ترخيص التمريض</p>
+
+    <a class="dl" href="https://github.com/Yu2rag/licentia/releases/latest/download/Licentia.apk" download>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M12 3v12"/><path d="m7 11 5 5 5-5"/><path d="M4 20h16"/>
+      </svg>
+      حمّل التطبيق
+    </a>
+    <p class="meta">الإصدار <bdi>1.0.0</bdi> · <bdi>558 كيلوبايت</bdi> · ملف <bdi>APK</bdi></p>
+  </header>
+
+  <section aria-labelledby="install-label">
+    <h2 class="label" id="install-label">طريقة التثبيت</h2>
+    <ol class="steps">
+      <li>
+        <span class="num">1</span>
+        <p>نزّل ملف <strong>APK</strong> على الموبايل من الزرار اللي فوق.</p>
+      </li>
+      <li>
+        <span class="num">2</span>
+        <p>لو ظهرت رسالة إن التثبيت من مصدر غير معروف، اضغط <strong>الإعدادات</strong> واسمح للمتصفح أو مدير الملفات إنه يثبّت التطبيقات.</p>
+      </li>
+      <li>
+        <span class="num">3</span>
+        <p>افتح الملف واضغط <strong>تثبيت</strong>. بعد كده افتح التطبيق وابدأ مذاكرة، ومش محتاج نت ولا تسجيل.</p>
+      </li>
+    </ol>
+  </section>
+
+  <footer>
+    <p class="dev">يوسف عبد الحميد</p>
+    <p class="role">مطوّر التطبيق</p>
+    <p class="copy">© 2026 Licentia · جميع الحقوق محفوظة</p>
+  </footer>
+
+</div>
+</body>
+</html>
