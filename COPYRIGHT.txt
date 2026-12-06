@@ -5,16 +5,39 @@ Version 1.0.2
 
 Copyright (c) 2026 Yusuf Abd El-hamid. All rights reserved.
 
-Licentia, including its name, icon, design, user interface, source code,
-question bank, explanations, glossary and all other content, is the work
-and property of Yusuf Abd El-hamid, who holds the copyright in it.
+THE APPLICATION
 
-No part of this app or its content may be copied, reproduced, modified,
-distributed, redistributed, resold, republished, sublicensed or made
-available to others, in whole or in part, in any form or by any means,
-without the prior written permission of the copyright holder.
+The Licentia application is the work of Yusuf Abd El-hamid and he holds the
+copyright in it: the source code, the build and packaging, the design, layout
+and colour system, the icon, the Licentia name and branding, the Arabic and
+English interface text, the glossary, and the landing page published at
+https://yu2rag.github.io/licentia/.
 
-Permission requests: yusufabdelhamid489@gmail.com
+THE QUESTION BANK
+
+The question bank is a compilation of practice questions gathered from
+unofficial student compilations of past examination questions and from one
+third-party practice website. It is a study aid. It is not official material
+and is not issued or endorsed by any authority, council, university or
+examination board.
+
+The selection of the questions, their reordering, and their organisation into
+the sections and categories used in this application are the work of Yusuf Abd
+El-hamid. The source compilations were not organised this way.
+
+No ownership is claimed over the individual third-party questions or their
+explanations.
+
+TERMS
+
+No part of this application, or of the material owned in it, may be copied,
+reproduced, modified, distributed, redistributed, resold, republished,
+sublicensed or made available to others, in whole or in part, in any form or by
+any means, without the prior written permission of the copyright holder.
+
+PERMISSION REQUESTS
+
+yusufabdelhamid489@gmail.com
 
 Developer and copyright holder
 Yusuf Abd El-hamid
