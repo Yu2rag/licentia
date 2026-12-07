@@ -1,0 +1,17 @@
+/* Licentia - web app layer: iPhone safe areas, no double-tap zoom, no rubber-band gap */
+html{ -webkit-text-size-adjust:100%; text-size-adjust:100%; background:#150d2e; overscroll-behavior:none; }
+body{ overscroll-behavior-y:none; }
+*{ touch-action:manipulation; }
+.screen{
+  padding:calc(8px + env(safe-area-inset-top)) 16px calc(132px + env(safe-area-inset-bottom));
+}
+.welcome{
+  padding:calc(14px + env(safe-area-inset-top)) 20px calc(24px + env(safe-area-inset-bottom));
+}
+.hdr{
+  top:0;
+  margin-top:calc(-1 * env(safe-area-inset-top));
+  padding-top:calc(10px + env(safe-area-inset-top));
+}
+.tabbar{ bottom:calc(12px + env(safe-area-inset-bottom)); }
+.tabbar::before{ height:calc(124px + env(safe-area-inset-bottom)); }
